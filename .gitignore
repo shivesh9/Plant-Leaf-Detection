@@ -1,0 +1,16 @@
+# Dataset
+PlantVillage/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Models (optional, if you want to exclude large models, but user has a 9MB model which is fine)
+# models/*.h5
