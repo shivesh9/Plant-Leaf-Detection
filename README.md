@@ -1,4 +1,4 @@
-# Plant Leaf Detection 🌿
+# Plant Deasease Detection 🌿
 
 An AI-powered web application that detects plant diseases from leaf images using Deep Learning. Built with TensorFlow and Streamlit.
 
